@@ -1,7 +1,7 @@
 # ToruAI
 
 [![Website](https://img.shields.io/badge/website-toruai.com-1f6feb?style=flat-square)](https://toruai.com)
-[![License: MIT](https://img.shields.io/badge/core-MIT-green?style=flat-square)](https://opensource.org/licenses/MIT)
+[![TORIS](https://img.shields.io/badge/TORIS-proprietary-6f42c1?style=flat-square)](https://toruai.com)
 [![Made in EU](https://img.shields.io/badge/hosted-EU%20%E2%80%A2%20GDPR-blueviolet?style=flat-square)](https://toruai.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ToruAI-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/toruai)
 
@@ -26,21 +26,10 @@ Classic BI shows you *what is happening* on a chart someone has to open and inte
 ## How it's built
 
 - **Single-tenant by design.** Every client gets their own instance on a **dedicated VPS in the European Union**. One client's data never meets another's. GDPR-aligned.
-- **Open core (MIT).** The TORIS core is public on GitHub. Each client runs their own instance on their own server — if they ever leave, the application, the data and the server stay with them.
-- **Extensible via `toru-plugin-api`.** A plugin SDK for building modules — independent agents, each with its own scope. Start with one, add more as the business needs them.
+- **Proprietary TORIS core.** The base technology is developed and maintained privately by ToruAI. Client data and client-specific results remain the client's.
+- **Modular architecture.** We agree the first module during Business Discovery and add one new module each month.
 - **Built in Rust.** A single compiled binary: memory-safe, fewer classes of bugs than typical web stacks, high stability.
 - **Model-agnostic LLM layer.** The right model for the task. Client data does not train any language model — knowledge accumulates only inside the client's own instance.
-
----
-
-## Repositories
-
-| Repo | What it is |
-|------|------------|
-| `toru-steering-center` | The open-source TORIS core (MIT). |
-| `toru-plugin-api` | Plugin SDK for building TORIS modules. |
-
-> Note: `toru-steering-center` is the repository name only — externally the product is **TORIS**.
 
 ---
 
@@ -66,7 +55,7 @@ ToruAI is led by its founder and lead advisor, **Tomasz Pijanowski** — one poi
 Kategoria własna: **„co się zmieniło, od kiedy i dlaczego"**. TORIS obserwuje dane operacyjne, analizuje je i podpowiada — w pętli, cały czas. Pytasz po ludzku (PL/EN, bez SQL), odpowiedź pochodzi z Twoich rzeczywistych danych, ze wskazanym źródłem.
 
 - **Osobna instancja dla każdego klienta** na dedykowanym **VPS w Unii Europejskiej** — zgodność z GDPR, dane jednego klienta nie spotykają się z innymi.
-- **Otwarty rdzeń (MIT)** na GitHubie + SDK **`toru-plugin-api`** do budowy modułów. Wszystko zostaje u klienta.
+- **Prywatny rdzeń TORIS** rozwijany przez ToruAI. Dane i rezultaty dotyczące firmy klienta należą do klienta; technologia bazowa pozostaje własnością ToruAI.
 - Zbudowany w **Rust** (jeden skompilowany plik binarny). Dane klienta nie trenują żadnego modelu językowego.
 
 Założyciel i doradca prowadzący: **Tomasz Pijanowski**. Strona: **https://toruai.com** · kontakt: **toru@toruai.com**
