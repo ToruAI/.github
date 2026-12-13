@@ -1,5 +1,7 @@
 # ToruAI
 
+ToruAI is a technology company from Wrocław, Poland, founded by [Tomasz Pijanowski](https://www.linkedin.com/in/tomaszpijanowski). We work with owners of established companies whose data is scattered across several systems, and every project has to help them earn more or spend less.
+
 **Building is cheap now; a well-defined problem is not.**
 
 We do forward deployed engineering (FDE): an engineer assigned to the client's company works on its data, in the software it already uses.
@@ -35,4 +37,4 @@ No API key, no database server. The demo runs on a real public case, the Southwe
 
 ---
 
-Wrocław, Poland. Founded by [Tomasz Pijanowski](https://www.linkedin.com/in/tomaszpijanowski). [Website](https://toruai.com/en) · [LinkedIn](https://www.linkedin.com/company/toruai) · [toru@toruai.com](mailto:toru@toruai.com)
+[Website](https://toruai.com/en) · [LinkedIn](https://www.linkedin.com/company/toruai) · [toru@toruai.com](mailto:toru@toruai.com)
