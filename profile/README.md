@@ -1,61 +1,38 @@
 # ToruAI
 
-[![Website](https://img.shields.io/badge/website-toruai.com-1f6feb?style=flat-square)](https://toruai.com)
-[![TORIS](https://img.shields.io/badge/TORIS-proprietary-6f42c1?style=flat-square)](https://toruai.com)
-[![Made in EU](https://img.shields.io/badge/hosted-EU%20%E2%80%A2%20GDPR-blueviolet?style=flat-square)](https://toruai.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ToruAI-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/toruai)
+**Building is cheap now; a well-defined problem is not.**
 
-**ToruAI** is a Polish technology company from Wrocław. We build **TORIS** — an agentic system that talks to your company's data.
+We do forward deployed engineering (FDE): an engineer assigned to the client's company works on its data, in the software it already uses.
 
-> **TORIS asks, answers, and shows you what matters — and sometimes speaks up on its own, because it found something.**
+1. **Map the company**: departments, people, software, processes and money.
+2. **Put a cost on each problem**, with a source for every number.
+3. **Solve one**, usually the most expensive, and leave a working system behind.
+4. **Go back to the map** and pick the next one.
 
----
+## What we work with
 
-## What is TORIS
+| | What it does | Code |
+|---|---|---|
+| **[offdesk](https://github.com/ToruAI/offdesk)** | Steps 1 and 2: turns interviews, documents and data into a graph of the company and ranks its problems by cost | Open source (Apache-2.0) |
+| **Steering Center** | Step 3: one place for the client's data, reports and the tools we build | Private |
+| **[TORIS](https://toruai.com/en/toris)** | An agent that answers questions about the client's company from the data in Steering Center | Proprietary |
 
-Most companies generate operational data for years — ERP, CRM, warehouse, service, invoices, emails — yet decisions still get made from a spreadsheet or from memory. TORIS closes that gap. It watches the data, analyzes it, and surfaces what changed. In a loop. All the time.
+## Try offdesk
 
-You ask in plain language, the way you'd ask an analyst. TORIS translates the question into a query against your data and answers in a way you can act on — in Polish or English, no SQL required. Every answer comes from your real data, with the source cited, so you can check the numbers yourself.
+[![offdesk demo: from an interview quote to a problem with a cost and an owner](https://raw.githubusercontent.com/ToruAI/offdesk/main/assets/screenshots/demo-key.gif)](https://github.com/ToruAI/offdesk)
 
-### The category: "what changed, since when, and why"
+```bash
+uvx offdesk demo
+```
 
-Classic BI shows you *what is happening* on a chart someone has to open and interpret. TORIS is built around a different question — **what changed, since when, and why.** It connects margin per product with lead time, supplier, returns and the text buried in tickets and emails, then tells you where to look first. The form of the answer adapts to the question: conversation, a view, an alert, a morning briefing.
+No API key, no database server. The demo runs on a real public case, the Southwest Airlines meltdown of December 2022.
 
----
+## Other open-source tools we built
 
-## How it's built
-
-- **Single-tenant by design.** Every client gets their own instance on a **dedicated VPS in the European Union**. One client's data never meets another's. GDPR-aligned.
-- **Proprietary TORIS core.** The base technology is developed and maintained privately by ToruAI. Client data and client-specific results remain the client's.
-- **Modular architecture.** We agree the first module during Business Discovery and add one new module each month.
-- **Built in Rust.** A single compiled binary: memory-safe, fewer classes of bugs than typical web stacks, high stability.
-- **Model-agnostic LLM layer.** The right model for the task. Client data does not train any language model — knowledge accumulates only inside the client's own instance.
-
----
-
-## Who's behind it
-
-ToruAI is led by its founder and lead advisor, **Tomasz Pijanowski** — one point of contact, from the first conversation to production. The principle: **business first, technology second.** A deterministic core where reliability matters, AI as the decision layer where judgment, language and ambiguity actually need it.
+- **[openspec-ui](https://github.com/ToruAI/openspec-ui)**: a live kanban board for OpenSpec changes across all your repos.
+- **[toru-claude-agents](https://github.com/ToruAI/toru-claude-agents)**: a Claude Code workflow that won't call work done until your tests, linter and build pass.
+- **[megg](https://github.com/ToruAI/megg)**: memory for AI agents, kept as markdown in your repo.
 
 ---
 
-## Links
-
-- Website: **https://toruai.com**
-- Contact: **toru@toruai.com**
-- LinkedIn: **https://www.linkedin.com/company/toruai**
-- Founder: **https://www.linkedin.com/in/tomaszpijanowski**
-
----
-
-## PL — w skrócie
-
-**ToruAI** to polska firma technologiczna z Wrocławia. Tworzymy **TORIS** — system agentowy, który rozmawia z danymi Twojej firmy: pyta, odpowiada, pokazuje — a czasem sam się odzywa, bo coś znalazł.
-
-Kategoria własna: **„co się zmieniło, od kiedy i dlaczego"**. TORIS obserwuje dane operacyjne, analizuje je i podpowiada — w pętli, cały czas. Pytasz po ludzku (PL/EN, bez SQL), odpowiedź pochodzi z Twoich rzeczywistych danych, ze wskazanym źródłem.
-
-- **Osobna instancja dla każdego klienta** na dedykowanym **VPS w Unii Europejskiej** — zgodność z GDPR, dane jednego klienta nie spotykają się z innymi.
-- **Prywatny rdzeń TORIS** rozwijany przez ToruAI. Dane i rezultaty dotyczące firmy klienta należą do klienta; technologia bazowa pozostaje własnością ToruAI.
-- Zbudowany w **Rust** (jeden skompilowany plik binarny). Dane klienta nie trenują żadnego modelu językowego.
-
-Założyciel i doradca prowadzący: **Tomasz Pijanowski**. Strona: **https://toruai.com** · kontakt: **toru@toruai.com**
+Wrocław, Poland. Founded by [Tomasz Pijanowski](https://www.linkedin.com/in/tomaszpijanowski). [Website](https://toruai.com/en) · [LinkedIn](https://www.linkedin.com/company/toruai) · [toru@toruai.com](mailto:toru@toruai.com)
